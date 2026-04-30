@@ -141,7 +141,6 @@ Install Node.js, Git, and Nginx:
 
 ```bash
 sudo yum update -y
-curl -fsSL https://rpm.nodesource.com/setup_20.x | sudo bash -
 sudo yum install -y  git nginx
 sudo dnf install -y nodejs
 ```
@@ -152,12 +151,6 @@ Clone and build frontend:
 git clone YOUR_REPO_URL bloodlink
 cd bloodlink/frontend
 npm install
-```
-
-Create frontend `.env.production`:
-
-```bash
-vi .env
 ```
 
 For backend by public IP: change on vite config.js
