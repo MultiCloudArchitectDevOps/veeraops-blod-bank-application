@@ -1,4 +1,4 @@
-# BloodLink
+# VeeraOps Blod Link
 
 BloodLink is a blood bank coordination application for donor registration, urgent blood requests, matching donors, live WebSocket alerts, and Gmail SMTP email communication.
 
