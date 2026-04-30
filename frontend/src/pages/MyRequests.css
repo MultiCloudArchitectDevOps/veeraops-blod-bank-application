@@ -1,0 +1,80 @@
+.my-requests__header {
+  margin-bottom: 1.5rem;
+}
+
+.my-requests__title {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.my-requests__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.my-request-card h2 {
+  margin-bottom: 0.35rem;
+}
+
+.my-request-card__date {
+  margin-top: 0.35rem;
+  font-size: 0.88rem;
+}
+
+.my-request-card__details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.my-request-card__detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.85rem 0.95rem;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(17, 32, 51, 0.08);
+  border-radius: 14px;
+}
+
+.my-request-card__label {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-family: var(--font-mono);
+}
+
+.my-request-card__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 1rem 0 0.75rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.my-request-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.my-request-card__notes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.25rem;
+}
+
+@media (max-width: 800px) {
+  .my-requests__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-request-card__details {
+    grid-template-columns: 1fr;
+  }
+}
